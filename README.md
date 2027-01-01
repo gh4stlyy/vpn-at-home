@@ -1,5 +1,8 @@
 # VPN at Home
 
+> [!CAUTION]
+> Allowing multiple people to use this VPN could get your home wifi blocked or banned by your ISP. USE AT YOUR OWN RISK!
+
 ## What is VPN at Home?
 
 VPN at Home is a personal VPN application that allows you to connect to your home computer remotely and access the internet through your home internet connection.
